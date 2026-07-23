@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hello, One Page</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #e8e6e1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  .card {
+    background-color: #f4f1ea;
+    border-radius: 24px;
+    width: 100%;
+    max-width: 1100px;
+    padding: 30px 40px 40px;
+  }
+
+  /* NAV */
+  .navbar {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+
+  .back-arrow {
+    font-size: 18px;
+    color: #2b2b2b;
+  }
+
+  .navbar .links {
+    display: flex;
+    gap: 24px;
+  }
+
+  .navbar .links a {
+    text-decoration: none;
+    color: #2b2b2b;
+    font-weight: 600;
+    font-size: 15px;
+  }
+
+  .navbar .links a:first-child {
+    color: #000;
+  }
+
+  /* MAIN CONTENT - flex layout */
+  .content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: flex-start;
+  }
+
+  /* LEFT TEXT SIDE */
+  .text-side {
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 480px;
+  }
+
+  .text-side h1 {
+    font-size: 48px;
+    color: #1b1b1b;
+    margin-bottom: 20px;
+  }
+
+  .text-side p {
+    color: #777;
+    max-width: 320px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+  }
+
+  .text-side .explore {
+    color: #1b1b1b;
+    font-weight: 600;
+    text-decoration: underline;
+    align-self: flex-start;
+  }
+
+  /* RIGHT IMAGE SIDE - flexbox grid */
+  .image-side {
+    flex: 1 1 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .top-row {
+    display: flex;
+    gap: 15px;
+  }
+
+  .img-box {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    flex: 1;
+  }
+
+  .top-row .img-box {
+    height: 260px;
+  }
+
+  .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .img-label {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.2;
+  }
+
+  .bottom-row .img-box {
+    height: 340px;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 700px) {
+    .navbar {
+      margin-bottom: 30px;
+    }
+    .text-side {
+      min-height: auto;
+    }
+    .top-row {
+      flex-direction: column;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+
+  <div class="navbar">
+    <span class="back-arrow">&#8592;</span>
+    <div class="links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Work</a>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <div class="text-side">
+      <h1>Hello,</h1>
+      <p>Just some placeholder text sitting here so the layout has something to say.</p>
+      <a href="#" class="explore">Explore</a>
+    </div>
+
+    <div class="image-side">
+      <div class="top-row">
+        <div class="img-box">
+          <span class="img-label">DESIGN<br>NERD</span>
+          <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=500&q=80" alt="Dog wrapped in blanket">
+        </div>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1518635017498-87f514b751ba?w=500&q=80" alt="Strawberries">
+        </div>
+      </div>
+      <div class="bottom-row">
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=900&q=80" alt="Purple flowers">
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
